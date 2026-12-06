@@ -45,6 +45,8 @@
 
 ## Controller Diagnostic Tools
 
+- [ControllerTest](https://controllertest.com/) — Free controller test suite: buttons, analog sticks, stick drift, deadzones, triggers, circularity and vibration. Six languages, no install, no account. Uses the Gamepad API.
+
 - [TechTester Stick Drift Test](https://techtester.online/stick-drift-test/) 
   — Real-time thumbstick drift detection with 0.03/0.08/0.15 
   severity thresholds.
