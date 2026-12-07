@@ -36,6 +36,7 @@
 
 - [TechTester Spacebar Counter](https://techtester.online/spacebar-tester/) 
   — Spacebar speed test with chatter diagnostic and CPS rank table.
+- [Device Tool Shed](https://devicetoolshed.com/) — Free browser checks for keyboards, microphones, webcams, speakers, displays, and game controllers.
 
 ## Document Generation Tools
 
